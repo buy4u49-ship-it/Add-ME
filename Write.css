@@ -1,0 +1,74 @@
+.u-section-1 .u-sheet-1 {
+  min-height: 1003px;
+}
+
+.u-section-1 .u-text-1 {
+  font-family: GmarketSansBold;
+  margin: 40px auto 0 29px;
+}
+
+.u-section-1 .u-form-1 {
+  height: 692px;
+  width: 1082px;
+  margin: 29px auto 60px;
+}
+
+.u-section-1 .u-input-1 {
+  font-family: GmarketSansBold;
+}
+
+.u-section-1 .u-form-group-2 {
+  margin-left: 0;
+}
+
+.u-section-1 .u-input-2 {
+  font-family: NanumSquare;
+}
+
+.u-section-1 .u-input-3 {
+  font-family: NanumSquare;
+}
+
+.u-section-1 .u-form-group-4 {
+  margin-left: 0;
+}
+
+.u-section-1 .u-btn-1 {
+  font-family: GmarketSansBold;
+}
+
+@media (max-width: 1199px) {
+  .u-section-1 .u-form-1 {
+    width: 940px;
+  }
+}
+
+@media (max-width: 991px) {
+  .u-section-1 .u-form-1 {
+    width: 720px;
+  }
+}
+
+@media (max-width: 767px) {
+  .u-section-1 .u-form-1 {
+    width: 540px;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-section-1 .u-form-1 {
+    width: 340px;
+  }
+}
+/* page-custom-fonts */
+@font-face {
+  font-family: 'GmarketSansBold';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/GmarketSansBold.otf);
+}@font-face {
+  font-family: 'NanumSquare';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/NanumSquare.ttf);
+}
